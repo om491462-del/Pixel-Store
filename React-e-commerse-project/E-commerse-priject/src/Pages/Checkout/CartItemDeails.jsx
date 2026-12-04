@@ -48,25 +48,25 @@ export function CartItemDetails({ cartItem, loadCart }) {
                         className="update-quantity-link link-primary"
                         onClick={handleUpdate}
                         style={{
-    color: '#2563eb',
-    cursor: 'pointer',
-    marginLeft: '8px',
-    fontWeight: '600',
-    fontSize: '15px'
-  }}
+                            color: '#2563eb',
+                            cursor: 'pointer',
+                            marginLeft: '8px',
+                            fontWeight: '600',
+                            fontSize: '15px'
+                        }}
                     >
-                      Update
+                        Update
                     </span>
                     <span
                         className="delete-quantity-link link-primary"
                         onClick={deleteCartItem}
                         style={{
-    color: '#2563eb',
-    cursor: 'pointer',
-    marginLeft: '8px',
-    fontWeight: '600',
-    fontSize: '15px'
-  }}
+                            color: '#2563eb',
+                            cursor: 'pointer',
+                            marginLeft: '8px',
+                            fontWeight: '600',
+                            fontSize: '15px'
+                        }}
                     >
                         Delete
                     </span>
