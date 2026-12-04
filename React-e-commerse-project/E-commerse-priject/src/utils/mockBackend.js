@@ -20,8 +20,11 @@ function getDeliveryOptions() {
 
 function getStoredCart() {
   try {
-    const saved = JSON.parse(localStorage.getItem(CART_KEY));
-    if (Array.isArray(saved) && saved.length > 0) return saved;
+    const raw = localStorage.getItem(CART_KEY);
+    if (raw !== null) {
+      const saved = JSON.parse(raw);
+      if (Array.isArray(saved)) return saved;
+    }
   } catch {}
   return [
     { productId: 'e43638ce-6aa0-4b85-b27f-e1d07eb678c6', quantity: 2, deliveryOptionId: '1' },
