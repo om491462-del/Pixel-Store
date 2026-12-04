@@ -54,9 +54,14 @@ export function ResultOfSearch({ cart, loadCart, searchWord, setSearchWord }) {
 
       <Header cart={cart} searchWord={searchWord} setSearchWord={setSearchWord} />
       <div className="home-page">
-        <h2 className="search-results-title">
-          Result of search {searchWord && <span>"{searchWord}"</span>}
-        </h2>
+       <h2 className="search-results-title">
+  Result of search{' '}
+  {searchWord && (
+    <span dir="ltr" style={{ unicodeBidi: 'isolate' }}>
+      "{searchWord}"
+    </span>
+  )}
+</h2>
 
         <FilterBar
           selectedCategory={selectedCategory}

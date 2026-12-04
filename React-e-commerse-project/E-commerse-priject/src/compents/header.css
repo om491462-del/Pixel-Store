@@ -178,3 +178,49 @@
   width: 26px;
   text-align: center;
 }
+@media (max-width: 675px) {
+  .header {
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  .header .header-link {
+    padding: 4px 6px;
+  }
+
+  .header .middle-section {
+    margin: 0 4px;
+    min-width: 0;
+  }
+
+  .header .search-bar {
+    min-width: 60px;
+    padding: 0 8px;
+    font-size: 13px;
+  }
+
+  .header .search-button {
+    width: 34px;
+  }
+
+  .header .right-section {
+    width: auto;
+    gap: 2px;
+  }
+
+  .header .orders-text,
+  .header .cart-text {
+    font-size: 13px;
+  }
+
+  .header .cart-icon {
+    width: 30px;
+  }
+
+  .header .cart-quantity {
+    right: 26px;
+    top: 4px;
+    font-size: 12px;
+    width: 20px;
+  }
+}
