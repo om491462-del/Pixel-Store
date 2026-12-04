@@ -1,0 +1,13 @@
+.search-results-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  padding-top:10px ;
+  margin: 24px 24px 12px 24px;
+  padding-left: 12px;
+  border-left: 4px solid #2563eb;
+}
+
+.search-results-title span {
+  color: #2563eb;
+}
