@@ -170,13 +170,24 @@
 
 .header .cart-quantity {
   color: #2563eb;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 800;
   position: absolute;
-  top: 8.5px;
-  right: 46px;
-  width: 26px;
+  top: 10px;
+  left: 10px;
+  width: 24px;
   text-align: center;
+  pointer-events: none;
+}
+
+@media (max-width: 675px) {
+  .header .cart-quantity {
+    color: #0f172a;
+    left: 7px;
+    top: 10px;
+    font-size: 11px;
+    width: 20px;
+  }
 }
 @media (max-width: 675px) {
   .header {
