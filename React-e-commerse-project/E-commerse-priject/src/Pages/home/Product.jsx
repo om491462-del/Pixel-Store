@@ -30,7 +30,7 @@ export function Product({ product, loadCart, onSelectProduct }) {
       style={{ cursor: 'pointer' }}
     >
       <div className="product-image-container">
-        <img className="product-image" src={product.image} />
+        <img loading="lazy" decoding="async" className="product-image" src={product.image} />
       </div>
 
       <div className="product-name limit-text-to-2-lines">
@@ -38,7 +38,7 @@ export function Product({ product, loadCart, onSelectProduct }) {
       </div>
 
       <div className="product-rating-container">
-        <img
+        <img loading="lazy" decoding="async"
           className="product-rating-stars"
           src={`images/ratings/rating-${product.rating.stars * 10}.png`}
         />
@@ -72,7 +72,7 @@ export function Product({ product, loadCart, onSelectProduct }) {
       <div className="product-spacer"></div>
 
       <div className="added-to-cart" style={{ opacity: word ? 1 : 0 }}>
-        <img src="images/icons/checkmark.png" />
+        <img loading="lazy" decoding="async" src="images/icons/checkmark.png" />
         Added
       </div>
 

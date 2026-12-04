@@ -48,7 +48,7 @@ export function Header({ cart, setSearchWord }) {
                     className="search-button"
                     onClick={handleSearch}
                 >
-                    <img className="search-icon" src="images/icons/search-icon.png" />
+                    <img loading="lazy" decoding="async" className="search-icon" src="images/icons/search-icon.png" />
                 </button>
             </div>
 
@@ -58,7 +58,7 @@ export function Header({ cart, setSearchWord }) {
                 </NavLink>
 
                 <NavLink className="cart-link header-link" to="/checkout">
-                    <img className="cart-icon" src="images/icons/cart-icon.png" />
+                    <img loading="lazy" decoding="async" className="cart-icon" src="images/icons/cart-icon.png" />
                     <div className="cart-quantity">{totalQuantity}</div>
                     <div className="cart-text">Cart</div>
                 </NavLink>

@@ -68,7 +68,7 @@ export function OrdersPage({ cart, searchWord, setSearchWord, loadCart }) {
                     return (
                       <Fragment key={orderProduct.product.id}>
                         <div className="product-image-container">
-                          <img src={orderProduct.product.image} />
+                          <img loading="lazy" decoding="async" src={orderProduct.product.image} />
                         </div>
 
                         <div className="product-details">
@@ -89,7 +89,7 @@ export function OrdersPage({ cart, searchWord, setSearchWord, loadCart }) {
                               <span className="buy-again-message">Added ✓</span>
                             ) : (
                               <>
-                                <img className="buy-again-icon" src="images/icons/buy-again.png" />
+                                <img loading="lazy" decoding="async" className="buy-again-icon" src="images/icons/buy-again.png" />
                                 <span className="buy-again-message">Add to Cart</span>
                               </>
                             )}

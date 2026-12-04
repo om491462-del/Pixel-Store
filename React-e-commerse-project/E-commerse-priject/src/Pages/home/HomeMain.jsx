@@ -64,7 +64,7 @@ return (
                   onClick={() => setSelectedProduct(product)}
                 >
                   <div className="horizontal-card-img">
-                    <img src={product.image} alt={product.name} />
+                    <img loading="lazy" decoding="async" src={product.image} alt={product.name} />
                   </div>
                   <div className="horizontal-card-name">{product.name}</div>
                   <div className="horizontal-card-footer">

@@ -47,7 +47,7 @@ export function CheckoutPage({ cart, loadCart }) {
           </div>
 
           <div className="checkout-header-right-section">
-            <img src="images/icons/checkout-lock-icon.png" />
+            <img loading="lazy" decoding="async" src="images/icons/checkout-lock-icon.png" />
           </div>
         </div>
       </div>

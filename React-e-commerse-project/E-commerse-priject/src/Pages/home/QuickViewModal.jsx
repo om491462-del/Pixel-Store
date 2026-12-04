@@ -23,7 +23,7 @@ import axios from "axios";
         </button>
 
         <div className="modal-image-side">
-          <img src={product.image} alt={product.name} />
+          <img loading="lazy" decoding="async" src={product.image} alt={product.name} />
         </div>
 
         <div className="modal-details-side">

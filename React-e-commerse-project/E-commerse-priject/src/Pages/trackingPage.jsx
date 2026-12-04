@@ -37,7 +37,7 @@ export function TrackingPage({cart}){
         </Link>
 
         <Link className="cart-link header-link" to="/checkout">
-          <img className="cart-icon" src="images/icons/cart-icon.png" />
+          <img loading="lazy" decoding="async" className="cart-icon" src="images/icons/cart-icon.png" />
           <div className="cart-quantity">orders.quanr</div>
           <div className="cart-text">Cart</div>
         </Link>
@@ -62,7 +62,7 @@ export function TrackingPage({cart}){
           Quantity: 1
         </div>
 
-        <img className="product-image" src="images/products/athletic-cotton-socks-6-pairs.jpg" />
+        <img loading="lazy" decoding="async" className="product-image" src="images/products/athletic-cotton-socks-6-pairs.jpg" />
 
         <div className="progress-labels-container">
           <div className="progress-label">
