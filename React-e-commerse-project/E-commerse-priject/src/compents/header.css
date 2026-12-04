@@ -183,12 +183,13 @@
 @media (max-width: 675px) {
   .header .cart-quantity {
     color: #0f172a;
-    left: 7px;
-    top: 10px;
+    left: 10px;
+    top: 14px;
     font-size: 11px;
     width: 20px;
   }
 }
+
 @media (max-width: 675px) {
   .header {
     padding: 0 10px;
